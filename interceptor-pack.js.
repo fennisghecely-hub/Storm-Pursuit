@@ -206,7 +206,7 @@
         img.src = encodeURI(vehicle.file);
     }
 
-    vehicles.forEach(loadSprite);
+    vehicles.forEach(v => {     v.file = v.file.replace(".webp", ".png");     loadSprite(v); });
 
     // Garage interface.
 
