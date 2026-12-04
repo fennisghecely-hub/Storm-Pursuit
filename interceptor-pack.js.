@@ -559,5 +559,8 @@
     };
 
     console.log("Storm Pursuit Interceptor Pack loaded");
-
+vehicles.forEach(v => {
+    v.file = v.file.replace(/\.webp$/i, ".png");
+    loadSprite(v);
+});
 })();
