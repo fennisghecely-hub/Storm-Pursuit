@@ -1122,9 +1122,4 @@ console.log(
 );
 
 })();
-<script src="interceptor-pack.js"></script>
-<script src="realism.js"></script>
-<script src="radar.js"></script>
-<script src="expansion.js"></script>
-</body>
-</html>
+
